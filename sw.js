@@ -8,7 +8,7 @@
 // The version below is stamped at build time, and activate drops every cache from an older one, so
 // a new build cannot leave a previous shell behind.
 
-const VERSION = 'app-DPORT7EY.js-app-4F9E2B73.css';
+const VERSION = 'app-I6ZQQTRO.js-app-B9675664.css';
 const SHELL = 'marvel-shell-' + VERSION;
 const ASSETS = 'marvel-assets-' + VERSION;
 const SHELL_FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png'];
