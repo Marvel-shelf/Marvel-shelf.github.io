@@ -14,6 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Marvel">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<script>/* Chrome reports a ResizeObserver notification that lands a frame late as a window error. It is a browser notice, not a crash, so it is dropped here before the app's own error surface can paint it as a broken page. */window.addEventListener("error",function(e){if(/^ResizeObserver loop/.test(e.message||"")){e.preventDefault();e.stopImmediatePropagation();}},true);</script>
 </head>
 <body>
 <div id="root"><p style="font:14px/21px system-ui,sans-serif;color:#c9ced5;padding:24px 18px">Loading the shelf…</p></div>

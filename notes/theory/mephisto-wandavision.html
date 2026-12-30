@@ -30,6 +30,7 @@
 <meta name="apple-mobile-web-app-title" content="Marvel">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+<script>/* Chrome reports a ResizeObserver notification that lands a frame late as a window error. It is a browser notice, not a crash, so it is dropped here before the app's own error surface can paint it as a broken page. */window.addEventListener("error",function(e){if(/^ResizeObserver loop/.test(e.message||"")){e.preventDefault();e.stopImmediatePropagation();}},true);</script>
 </head>
 <body>
 <div id="root"><main style="font:15px/1.7 system-ui,sans-serif;color:#c9ced5;background:#0a0b0e;padding:24px 18px"><h1 style="color:#fff;font-size:22px">ميفيستو هو من يقف خلف ويستفيو</h1><p>نظرية اتنفت على رف مارفل. حرق: متوسط. كل إشارة حمراء وكل جار غريب في WandaVision فُسّرت على أنها الشيطان ميفيستو.</p><p><a style="color:#ff8b84" href="https://marvel-shelf.github.io/notes/theory/mephisto-wandavision">رف مارفل · Marvel Shelf</a></p></main></div>
