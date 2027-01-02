@@ -1,7 +1,7 @@
 {
-  "name": "Marvel, phase by phase",
-  "short_name": "Marvel",
-  "description": "Every Marvel film and series in release order, with episodes, cast and stats. التحليلات وملاحظات ما بعد النهاية والنظريات للأعضاء.",
+  "name": "رف مارفل — Marvel Shelf",
+  "short_name": "رف مارفل",
+  "description": "كل أفلام ومسلسلات مارفل ونظرياتها وشخصياتها وأسلحتها في مكان واحد. Every Marvel film, series, theory and character in one place.",
   "id": "/",
   "start_url": "./",
   "scope": "./",
@@ -9,9 +9,12 @@
   "orientation": "portrait",
   "background_color": "#0a0b0e",
   "theme_color": "#0a0b0e",
-  "lang": "en",
+  "lang": "ar",
   "dir": "auto",
-  "categories": ["entertainment", "books"],
+  "categories": [
+    "entertainment",
+    "books"
+  ],
   "icons": [
     {
       "src": "./icons/icon-192.png",
